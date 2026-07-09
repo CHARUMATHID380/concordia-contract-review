@@ -25,8 +25,8 @@ node -v
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/CHARUMATHID380/concordia-contract-review.git
+cd concordia-contract-review
 ```
 (Replace the URL above with your actual repository URL.)
 
