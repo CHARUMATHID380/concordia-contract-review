@@ -1,0 +1,24 @@
+{
+  "name": "concordia-backend",
+  "version": "1.0.0",
+  "description": "Secure server-side proxy for Concordia AI Contract Review Assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "contract-analysis",
+    "gemini",
+    "express",
+    "proxy"
+  ],
+  "author": "Concordia Team",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.2.0"
+  }
+}
